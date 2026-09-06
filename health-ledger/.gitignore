@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+# never commit personal data or credentials
+*.db
+*.db-wal
+*.db-shm
+raw/
+secrets.json
+garmin_tokens/
+.env

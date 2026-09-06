@@ -9,3 +9,8 @@
 
   Run `npm run dev` to start the development server.
   
+  ## Also in this repository
+
+  - `health-ledger/` — a separate Python project: Garmin + Renpho health data synced into a local
+    SQLite database that Claude reads through an MCP server. See `health-ledger/README.md`.
+  - `docs/health-mcp-strategy.md` — the strategy behind it. Intended to move to its own repository.
